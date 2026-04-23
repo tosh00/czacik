@@ -15,10 +15,16 @@ const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
 // Middleware
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, 'statics')));
 
 // System instruction (Context for the chatbot)
 const instructionsPath = path.join(__dirname, 'system_instructions.txt');
 const SYSTEM_INSTRUCTION = fs.readFileSync(instructionsPath, 'utf8');
+
+app.get('/', (req, res) => {
+    // serve static main.html file
+    res.sendFile(path.join(__dirname, 'statics/main.html'));
+});
 
 // Chat Endpoint
 app.post('/api/chat', async (req, res) => {

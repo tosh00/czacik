@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Powiat Tucholski - Makieta (Wersja 2.0)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="site-wrapper">
+
+    <header class="header-top">
+        <div class="header-container flex-between">
+            <div class="logo-area flex-center-y">
+                <img src="herb-tuchola.png" alt="Herb Powiatu Tucholskiego" class="site-herb">
+                <div class="logo-text">
+                    <h1>Powiat Tucholski</h1>
+                    <span>Samorządowy Portal Internetowy</span>
+                </div>
+            </div>
+            
+            <div class="utilities-area flex-center-y">
+                <div class="accessibility-controls flex-center-y">
+                    <button class="night-mode" title="Tryb nocny"><i class="fas fa-circle-notch"></i></button>
+                    <button class="font-size" title="Powiększ czcionkę">A+</button>
+                </div>
+                
+                <div class="search-form flex-center-y">
+                    <input type="text" placeholder="Wpisz szukaną treść...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="utility-icons flex-center-y">
+                    <button class="bip-icon" title="BIP">BIP</button>
+                    <button class="epuap-icon" title="ePUAP"><img src="epuap.png" alt="ePUAP"></button>
+                    <button class="facebook-icon" title="Facebook"><i class="fab fa-facebook-f"></i></button>
+                </div>
+            </div>
+            <button class="mobile-nav-toggle" id="mobileMenuBtn">☰ Menu</button>
+        </div>
+    </header>
+
+    <nav class="main-navigation" id="mainNav">
+        <div class="nav-container container">
+            <ul>
+                <li><a href="#"><i class="fas fa-bullhorn"></i> Aktualności</a></li>
+                <li class="active"><a href="#"><i class="fas fa-building"></i> Powiat</a></li>
+                <li><a href="#"><i class="fas fa-map-signs"></i> Turystyka</a></li>
+                <li><a href="#"><i class="fas fa-project-diagram"></i> Projekty</a></li>
+                <li><a href="#"><i class="fas fa-envelope"></i> Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="panoramic-background-wrapper">
+        <div class="panoramic-overlay"></div>
+        <img src="panorama-glowa.jpg" alt="Panorama" class="hero-image">
+    </div>
+
+    <div class="main-content-area container">
+        <div class="layout-grid">
+            
+            <aside class="sidebar-left content-card elevate">
+                <nav class="side-menu-nav">
+                    <ul>
+                        <li><a href="#">Nieodpłatna Pomoc Prawna</a></li>
+                        <li><a href="#">Rzecznik Konsumentów</a></li>
+                        <li><a href="#">Zespół ds. Orzekania o Niepełnosprawności</a></li>
+                        <li><a href="#">Biuro Rzeczy Znalezionych</a></li>
+                        <li><a href="#">Strategia ORSG</a></li>
+                        <li><a href="#">Uniwersytet III Wieku</a></li>
+                        <li><a href="#">Aktualności</a></li>
+                        <li><a href="#">Plan zajęć</a></li>
+                        <li><a href="#">Rada programowa UTW</a></li>
+                        <li><a href="#">Ochrona Danych Osobowych</a></li>
+                        <li><a href="#">Inspektor ochrony danych</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="content-main content-card elevate">
+                <h2>Komunikaty innych instytucji</h2>
+
+                <article class="news-post">
+                    <img src="people_stock.jpg" alt="Miniatura" class="news-thumb">
+                    <div class="news-details">
+                        <p class="post-date">2026-03-03 10:36</p>
+                        <h3><a href="#">Aktywny Rodzic a RKO: zapewnienie ciągłości wypłaty świadczeń w okresie przejściowym</a></h3>
+                        <p class="post-excerpt">ZUS wypłacił już ponad 317 mln zł w ramach programu „Aktywny Rodzic”. Wsparcie trafiło do ponad 272 tys...</p>
+                    </div>
+                </article>
+
+                <article class="news-post">
+                    <img src="people_stock_2.jpg" alt="Miniatura" class="news-thumb">
+                    <div class="news-details">
+                        <p class="post-date">2024-03-04 07:56</p>
+                        <h3><a href="#">Ostatnia szansa na 300 plus!</a></h3>
+                        <p class="post-excerpt">30 listopada upływa termin składania wniosków o 300 plus na wyprawkę szkolną w ramach programu „Dobry Start”.</p>
+                    </div>
+                </article>
+            </main>
+
+            <aside class="sidebar-right content-card elevate" style="padding: 0;">
+                <nav class="right-menu-nav">
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <img src="map.png" alt="Mapa">
+                                <span>Powiat Tucholski</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="road.png" alt="Mapa dróg">
+                                <span>Mapa dróg powiatowych</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-video video-icon"></i>
+                                <span>Transmisje Sesji Rady Powiatu</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="eu.jpg" alt="EU">
+                                <span>Unia Europejska</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="travel.jpg" alt="Logo Travel">
+                                <span>Kujawsko-Pomorska Organizacja Turystyczna</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container container flex-between">
+            <div class="footer-col contact-info">
+                <h3>Dane kontaktowe</h3>
+                <p><strong>Powiat Tucholski</strong><br>
+                ul. Pocztowa 7, 89-500 Tuchola<br>
+                NIP: 5611327276<br>
+                Regon: 092351096</p>
+            </div>
+            <div class="footer-col useful-links">
+                <h3>Przydatne</h3>
+                <ul>
+                    <li><a href="#">Polityka prywatności</a></li>
+                    <li><a href="#">Mapa serwisu</a></li>
+                    <li><a href="#">Deklaracja dostępności</a></li>
+                </ul>
+            </div>
+            <div class="footer-col important-links">
+                <h3>Ważne</h3>
+                <ul>
+                    <li><a href="#">Aktualności</a></li>
+                    <li><a href="#">Powiat</a></li>
+                    <li><a href="#">Projekty</a></li>
+                    <li><a href="#">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Makieta przygotowana przez AI. Odtwarza wygląd serwisu Powiatu Tucholskiego.</p>
+        </div>
+        
+        <div class="chatbot-container">
+            <div class="chatbot-window" id="chatWindow">
+                <div class="chat-header">
+                    <h4>Wirtualny Asystent</h4>
+                    <button id="chatCloseBtn">&times;</button>
+                </div>
+                
+                <div class="chat-messages">
+                    <div class="message bot">
+                        <div class="msg-bubble">Dzień dobry! W czym mogę pomóc?</div>
+                    </div>
+                </div>
+                
+                <div class="chat-input">
+                    <input type="text" placeholder="Napisz wiadomość...">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+    
+            <button class="chatbot-toggle" id="chatToggleBtn">
+                <i class="fas fa-comment-dots"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
