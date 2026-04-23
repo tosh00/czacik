@@ -48,7 +48,8 @@ app.post('/api/chat', async (req, res) => {
         });
     } catch (error) {
         console.error('Error calling Gemini API:', error);
-        res.status(500).json({ error: 'Internal server error while processing your request.' });
+        // res.status(500).json({ error: 'Internal server error while processing your request.' });
+        res.json({ reply: 'Przepraszamy, wystąpił błąd przy przetwarzaniu Twojej wiadomości. Prosimy spróbować ponownie.' });
     }
 });
 
