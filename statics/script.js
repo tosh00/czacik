@@ -31,6 +31,9 @@ document.addEventListener("DOMContentLoaded", function () {
             chatWindow.classList.remove("active");
         });
 
+        // Historia czatu do utrzymywania kontekstu
+        let chatHistory = [];
+
         // --- FUNKCJA WYSYŁANIA WIADOMOŚCI ---
         function sendMessage() {
             // Pobieramy to, co wpisał użytkownik
@@ -55,16 +58,24 @@ document.addEventListener("DOMContentLoaded", function () {
                 // 3. Przewijamy czat na sam dół, żeby widzieć nową wiadomość
                 chatMessages.scrollTop = chatMessages.scrollHeight;
 
+                // Dodajemy wiadomość użytkownika do historii
+                chatHistory.push({ role: "user", parts: [{ text: text }] });
+
                 // 4. Prawdziwa odpowiedź z API bota
                 fetch('/api/chat', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json'
                     },
-                    body: JSON.stringify({ message: text })
+                    body: JSON.stringify({ history: chatHistory })
                 })
                     .then(response => response.json())
                     .then(data => {
+                        // Zapisujemy odpowiedź bota w historii
+                        if (data.reply) {
+                            chatHistory.push({ role: "model", parts: [{ text: data.reply }] });
+                        }
+
                         const botDiv = document.createElement("div");
                         botDiv.className = "message bot";
 

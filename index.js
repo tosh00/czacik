@@ -29,15 +29,15 @@ app.get('/', (req, res) => {
 // Chat Endpoint
 app.post('/api/chat', async (req, res) => {
     try {
-        const { message } = req.body;
+        const { history } = req.body;
 
-        if (!message) {
-            return res.status(400).json({ error: 'Message is required' });
+        if (!history || !Array.isArray(history)) {
+            return res.status(400).json({ error: 'History array is required' });
         }
 
         const response = await ai.models.generateContent({
             model: 'gemini-2.5-flash-lite',
-            contents: message,
+            contents: history,
             config: {
                 systemInstruction: SYSTEM_INSTRUCTION
             }
